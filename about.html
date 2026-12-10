@@ -133,6 +133,21 @@
       border-top: 1px solid rgba(128, 164, 237, 0.1);
     }
 
+    /* ── HEADER CENTERING ── */
+    .page-header { text-align: center; }
+    .page-header h1 { margin: 0 auto 28px; }
+    .page-tagline { margin: 0 auto; }
+
+    /* ── SCROLL CUE ── */
+    .page-scroll-cue {
+      display: block;
+      margin-top: 48px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
     /* ── MOBILE ── */
     @media (max-width: 768px) {
       .chapter {
@@ -191,6 +206,7 @@
   <header class="page-header">
     <h1>Who Is This Guy?</h1>
     <p class="page-tagline">Someone once said a person is a collection of their experiences. Me. I said that. But also BJ Neblett.</p>
+    <span class="page-scroll-cue">Scroll to explore ↓</span>
   </header>
 
   <!-- 01 Shakespeare Summer Camp -->
