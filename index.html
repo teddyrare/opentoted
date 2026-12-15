@@ -508,6 +508,64 @@
       .samples-footer-note {
         padding: 48px 24px;
       }
+      .cta {
+        padding: 64px 24px 72px;
+      }
+      .cta-copy {
+        font-size: 20px;
+      }
+      .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      .cta-btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+      }
+    }
+
+    /* ── CTA ── */
+    .cta {
+      padding: 80px 48px 96px;
+      text-align: center;
+      border-top: 1px solid rgba(128, 164, 237, 0.15);
+    }
+
+    .cta-copy {
+      font-size: clamp(20px, 2.5vw, 26px);
+      line-height: 1.55;
+      color: var(--white);
+      font-weight: 300;
+      max-width: 580px;
+      margin: 0 auto 40px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 12px 28px;
+      border-radius: 100px;
+      background: var(--purple);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      box-shadow: 0 4px 16px rgba(155, 72, 155, 0.4), 0 2px 6px rgba(0,0,0,0.3);
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .cta-btn:hover {
+      box-shadow: 0 6px 22px rgba(155, 72, 155, 0.55), 0 3px 8px rgba(0,0,0,0.3);
+      transform: translateY(-1px);
     }
 
   </style>
@@ -659,6 +717,14 @@
     </div>
 
     <p class="samples-footer-note">More learning content will be added here as I make it.</p>
+  </section>
+
+  <section class="cta">
+    <p class="cta-copy">I'm looking for my next opportunity. If you're looking for someone who can creatively execute, hit me up.</p>
+    <div class="cta-buttons">
+      <a href="mailto:opentoted@gmail.com" class="cta-btn">Email me</a>
+      <a href="https://linkedin.com/in/teddyrare" target="_blank" class="cta-btn">Connect on LinkedIn</a>
+    </div>
   </section>
 
   <div class="copyright">© 2026 Ted White</div>
