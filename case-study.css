@@ -491,19 +491,39 @@ body {
 }
 
 .cs-cta p {
-  font-size: 19px;
-  color: rgba(245, 245, 240, 0.82);
+  font-size: clamp(16px, 2vw, 21px);
+  line-height: 1.55;
+  color: var(--white);
+  font-weight: 300;
+  max-width: 580px;
+  margin: 0 auto 40px;
 }
 
-.cs-cta a {
-  color: var(--blue);
+.cs-cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cs-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 28px;
+  border-radius: 100px;
+  background: var(--purple);
+  color: var(--white);
   text-decoration: none;
-  border-bottom: 1px solid var(--blue);
-  padding-bottom: 1px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 16px rgba(155, 72, 155, 0.4), 0 2px 6px rgba(0,0,0,0.3);
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
 }
 
-.cs-cta a:hover {
-  opacity: 0.75;
+.cs-cta-btn:hover {
+  box-shadow: 0 6px 22px rgba(155, 72, 155, 0.55), 0 3px 8px rgba(0,0,0,0.3);
+  transform: translateY(-1px);
 }
 
 /* ─── PIRATE MODAL ──────────────────────────────────── */
