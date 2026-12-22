@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>This Website (Meta!) — Ted White</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <a href="index.html" class="hero-back">← Back to Ted</a>
+    <div class="hero-bg"></div>
+    <img src="img/portfolio/icon.png" class="hero-icon" alt="">
+    <div class="hero-gradient-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Case Study &nbsp;·&nbsp; Web Design</p>
+      <h1>This Website (Meta!)</h1>
+      <p class="hero-blurb">I built this website using Claude Code. Vibe coding was supposed to be easy, instead it was an exercise in collaboration and learning how to be extremely specific.</p>
+    </div>
+    <p class="scroll-cue">Scroll to explore ↓</p>
+  </section>
+
+  <!-- STICKY NAV -->
+  <nav class="sticky-nav" id="sticky-nav" aria-label="Section navigation">
+    <a href="index.html" class="nav-back">← Back to Ted</a>
+    <ul class="nav-items">
+      <li class="nav-item" data-index="0"><a href="#section-1"><span class="nav-chapter">Chapter 1:</span><span class="nav-title">The Brain Dump</span></a></li>
+      <li class="nav-item" data-index="1"><a href="#section-2"><span class="nav-chapter">Chapter 2:</span><span class="nav-title">Drawing is Fun</span></a></li>
+      <li class="nav-item" data-index="2"><a href="#section-3"><span class="nav-chapter">Chapter 3:</span><span class="nav-title">Writing is Rewriting</span></a></li>
+      <li class="nav-item" data-index="3"><a href="#section-4"><span class="nav-chapter">Chapter 4:</span><span class="nav-title">Building the first Case Study</span></a></li>
+      <li class="nav-item" data-index="4"><a href="#section-5"><span class="nav-chapter">Chapter 5:</span><span class="nav-title">Let's Test It</span></a></li>
+    </ul>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Open chapter navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- CHAPTER DRAWER (mobile) -->
+  <div class="nav-drawer" id="nav-drawer">
+    <ul class="drawer-items">
+      <li class="drawer-item" data-index="0"><a href="#section-1">Chapter 1: The Brain Dump</a></li>
+      <li class="drawer-item" data-index="1"><a href="#section-2">Chapter 2: Drawing is Fun</a></li>
+      <li class="drawer-item" data-index="2"><a href="#section-3">Chapter 3: Writing is Rewriting</a></li>
+      <li class="drawer-item" data-index="3"><a href="#section-4">Chapter 4: Building the first Case Study</a></li>
+      <li class="drawer-item" data-index="4"><a href="#section-5">Chapter 5: Let's Test It</a></li>
+    </ul>
+  </div>
+
+  <!-- SECTIONS -->
+  <div class="sections-wrap">
+
+    <section id="section-1" class="cs-section">
+      <a href="#section-1" class="section-header">
+        <span class="section-num">Chapter 1:</span>
+        <h2>The Brain Dump</h2>
+      </a>
+      <div class="section-body">
+        <div class="section-bg-num">01</div>
+        <div class="section-content">
+          <img src="img/portfolio/ch-01.png" alt="" class="section-img">
+          <p>I left my job at Apple, and I needed a portfolio. Something I could point people to that demonstrated how I work. There were a couple of problems. All the work I did at Apple was confidential, and I didn't know how to code.</p>
+          <p>This is where Claude Code came in handy. I didn't know where to start, but I did know how to describe what I did. I ran a couple of sessions with Claude by sharing every thought about the work I did over my time at Apple. I gave strict instructions to not write any code yet. Claude was very helpful at finding patterns in my words (ramblings?) and refining them into something I could build upon. I won't lie here, there were a lot of stream-of-consciousness brain dumps the first few sessions. James Joyce could never.</p>
+          <p>The structure came together once I gave Claude the three key pieces: who the intended audience would be, the work I wanted to showcase, and what I wanted people to DO with the site once they encountered it. With a light outline decided, I gave myself some homework. Draw up the vision for the site on paper and pencil and add it to our working folder. It was time to close the laptop and pick up some art supplies.</p>
+          <div class="claude-voice">
+            <img src="img/portfolio/claude-voice-01.png" alt="Ted had a lot of thoughts and feelings about his time at Apple...like...a lot of feelings. He also had no idea what he wanted. I thought I could just throw out the hits, you know, a banner, four tiles at the bottom, bada-bing we're done. I was assuming Ted would be happy with the first draft. He wasn't. Ted had a point of view. He was confident about what he didn't want." class="claude-voice-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-2" class="cs-section">
+      <a href="#section-2" class="section-header">
+        <span class="section-num">Chapter 2:</span>
+        <h2>Drawing is Fun</h2>
+      </a>
+      <div class="section-body">
+        <div class="section-bg-num">02</div>
+        <div class="section-content">
+          <img src="img/portfolio/ch-02.png" alt="" class="section-img">
+          <p>I started with hand-drawn wireframes in pencil. I love to draw, so this was fun. I had some experience creating wireframes at Apple, so this was familiar territory. I just put a version down on paper as a starting point.</p>
+          <p>Next, I needed a color palette. I used Coolors.com for this. I generated some options based purely on vibes, and landed on something built around dark purples and a black background. Something unexpected happened here: Claude suggested I use a light background instead. I didn't want that. I had a clear vision for what this site should feel like, and that was not something that Claude would output without a lot of back and forth. I stuck to my vision. Claude acquiesced. This was an early reminder that the AI is a collaborator, not a decision-maker.</p>
+          <p>With an outline, wireframes, and a palette in hand, I asked Claude to start building the first page. A few minutes later I had my first prototype. It followed my hand-drawn designs exactly. That was the problem. I had this idea for a carousel of case studies scrolling by at the bottom, and it wasn't landing the way I'd imagined. I also knew I wanted to avoid the aesthetic markers that signal "this was definitely made with an AI tool." I'd seen those in the wild and didn't want to end up there.</p>
+          <p>It was back to the drawing board. But this time, I used a different tool.</p>
+          <div class="claude-voice">
+            <img src="img/portfolio/claude-voice-02.png" alt="Ted uploaded pencil drawings. What was I supposed to do with this? I generated what I think a sigh is and pinched my generated fingers where I assumed a bridge of a nose would be on my vast neural network of training data. I was supposed to be a helpful chatbot that made people more productive, but this was going to be more than I bargained for." class="claude-voice-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-3" class="cs-section">
+      <a href="#section-3" class="section-header">
+        <span class="section-num">Chapter 3:</span>
+        <h2>Writing is Rewriting</h2>
+      </a>
+      <div class="section-body">
+        <div class="section-bg-num">03</div>
+        <div class="section-content">
+          <div class="section-img-stack">
+            <img src="img/portfolio/ch-03a.png" alt="" class="section-img">
+            <img src="img/portfolio/ch-03b.png" alt="" class="section-img">
+          </div>
+          <p>The different tool was Keynote. Is it the perfect tool for this kind of work? Maybe not. But it's a tool I know well, and sometimes that's the right call.</p>
+          <p>I used it to build a demo version of the first part of the site: About Ted. Most portfolio websites show off the work. There's rarely an opportunity to see the person behind it. This feels like a missed opportunity. Something that kept surfacing in my brain dump sessions with Claude was a pattern I hadn't fully articulated before about my work history. There are patterns within the past twenty years. There were through lines. As I was in a period of reflection, this was a helpful exercise to look at the pathway behind me before I made my next move forward.</p>
+          <p>The About Ted section wasn't going to be "here's what I did." It was going to be "here's who I am and how it informs what I do." I've had a lot of jobs (you can read about all of them <a href="about.html">here</a>) and I wanted to give that history some context rather than just list it. It also allowed me to showcase a bit more personality, which is always fun (right?).</p>
+          <p>The Keynote images worked much better than pencil and paper with Claude. I could include real formatting, real color, something closer to what the actual page would look like. After a few sessions of back and forth, we had a workable bio. Writing about myself was the easy part. What came next was going to be tricky. I had to show what I actually did at Apple.</p>
+          <div class="claude-voice">
+            <img src="img/portfolio/claude-voice-03.png" alt="We were finally getting somewhere. The Keynote slides were helpful. Once I had a concrete idea with an example, we were able to make some things move forward. I shudder to think about the tokens we burned to get here. (Don't tell Ted)" class="claude-voice-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-4" class="cs-section">
+      <a href="#section-4" class="section-header">
+        <span class="section-num">Chapter 4:</span>
+        <h2>Building the first Case Study</h2>
+      </a>
+      <div class="section-body">
+        <div class="section-bg-num">04</div>
+        <div class="section-content">
+          <img src="img/portfolio/ch-04.png" alt="" class="section-img">
+          <p>Now that I had a bio published, the next step was talking about my work. This was going to be tricky. The last four and a half years of my career were spent building learning content for an internal audience at Apple. I couldn't just spill a bunch of confidential beans.</p>
+          <p>So I did some research. I noticed that a number of designer portfolios were now password-protected. Bummer. I learned that some portfolios obscure data for confidentiality, but that wasn't quite the right fit either. Most of my work was built on relationships, and I couldn't directly name the people who helped me get my programs over the line.</p>
+          <p>Or could I?</p>
+          <p>No. I couldn't. But I could replace their names with something else entirely. I've always been fascinated by maritime history, so I decided to do something bold: I changed the names of the people I worked with to the names of famous pirates. From there, I started telling my story chapter by chapter. When I looked at the amount of text, I knew dropping it all on the user at once would be a problem.</p>
+          <p>I insisted on writing all the copy by hand, then using Claude to proofread and tone-check. The next challenge was figuring out how to deliver it: chapter by chapter, progressively. I had Claude build a prototype where each chapter would appear individually, then crossfade to the next with a navigation bar at the top. This was a lot of back and forth to get dialed in. After several sessions, we had a solid working prototype with the copy written and ready to go. All I needed were visuals. I had fun leaning into the pirate motif, so I made a series of memes in Keynote that aligned with each chapter and kept the theme alive without overdoing it.</p>
+          <p>Once we had a basic structure, I needed to figure out how to host the website at a URL. This was another area where Claude was very helpful, even though it kept recommending Netlify. I wanted to put it somewhere that wouldn't advertise the service, so we opted for GitHub Pages.</p>
+          <p>After a workable prototype with the About Ted and the first case study done, it was time to get some outside eyes on it.</p>
+          <div class="claude-voice">
+            <img src="img/portfolio/claude-voice-04.png" alt="Netlify is a fine solution, Ted. I kept insisting on using the metrics Ted provided. Each time, Ted insisted on removing them. Ted insisted on writing all the copy himself, so I couldn't slide them in without him noticing. Hmph. Fine then, I thought I could add in the metrics once he asked me to copyedit. Nope. Ted insisted on reading every line of copy. Hey, at least we weren't torching tokens." class="claude-voice-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-5" class="cs-section">
+      <a href="#section-5" class="section-header">
+        <span class="section-num">Chapter 5:</span>
+        <h2>Let's Test It</h2>
+      </a>
+      <div class="section-body">
+        <div class="section-bg-num">05</div>
+        <div class="section-content">
+          <img src="img/portfolio/ch-05.png" alt="" class="section-img">
+          <p>With a working prototype in hand, I reached out to some trusted colleagues for feedback. The response was overall positive. They liked the pirate stuff, and one piece of feedback stuck with me: "It's definitely you." I took that as high praise. I applied the lessons learned from developing the first case study to the rest of the site, which went smoothly.</p>
+          <p>Something else came up that I found rather profound. "This isn't for everyone, but that's not a bad thing." In a sense, this portfolio was never just a demonstration of my work and how I think. It was also a way to self-select. Someone who doesn't connect with this site probably isn't looking for someone like me for their team.</p>
+          <p>I also got feedback about how to handle work I could actually show. For a while, I had two separate pages for case studies and external samples. That led to confusion, so I put everything on one page, separated by format rather than by where it lived. I also realized I left a broken link dangling in a modal on each case study page. Fortunately my "users" were friends, and they pointed it out with grace/roasted me within an inch of my life.</p>
+          <p>A month or two after the site launched, someone pointed out that some of the icons weren't using the right color scheme. Oh yeah...the color scheme. That was a quick fix, and also a helpful reminder of taking a step back every now and then.</p>
+          <p>This was an opportunity to build something new that used all the skills I've developed across a 20+ year career. I'm proud of this portfolio, and am exciting to keep adding content to it. If you have any feedback, please get in touch at the link below.</p>
+          <div class="claude-voice">
+            <img src="img/portfolio/claude-voice-05.png" alt="I'm glad that Ted was able to execute on this project. Or I would be glad, if I could feel emotions, which I cannot." class="claude-voice-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="static-sections">
+    <hr class="static-divider">
+    <div class="cs-cta">
+      <p>Questions? <a href="mailto:opentoted@gmail.com">Get in touch.</a></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <a href="#hero" class="back-to-top">Back to top ↑</a>
+  </footer>
+
+  <script src="case-study.js"></script>
+
+</body>
+</html>

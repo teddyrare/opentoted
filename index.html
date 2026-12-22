@@ -568,6 +568,19 @@
       transform: translateY(-1px);
     }
 
+    /* ── WORK SAMPLES CASE CARD ── */
+    .work-samples-card-wrap {
+      padding: 48px 48px 0;
+      max-width: 1296px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 768px) {
+      .work-samples-card-wrap {
+        padding: 32px 20px 0;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -688,6 +701,26 @@
     <div class="work-samples-header">
       <h2 class="work-samples-heading">Work Samples</h2>
       <p class="work-samples-intro">All my work at Apple is obscured intentionally for confidentiality. Here are some work samples I can actually show you.</p>
+    </div>
+
+    <div class="work-samples-card-wrap">
+      <a class="case-card" href="case-study-portfolio.html">
+        <div class="case-card-text">
+          <h3 class="case-card-title">This Website (Meta!)</h3>
+          <p class="case-card-subtitle">Web Design &middot; Storytelling &middot; Vibe Coding with Intention</p>
+          <p class="case-card-summary">I built this website using Claude Code. Vibe coding was supposed to be easy, instead it was an exercise in collaboration and learning how to be extremely specific.</p>
+        </div>
+        <div class="case-card-visual">
+          <img src="img/portfolio/icon.png" class="case-card-icon" alt="">
+        </div>
+        <div class="case-card-cta">
+          <span class="case-card-cta-text">Read more</span>
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M4 24 Q4 8 24 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M19 3 L24 8 L19 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
     </div>
 
     <div class="sample">

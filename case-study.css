@@ -626,6 +626,83 @@ body {
   opacity: 0.75;
 }
 
+/* ─── CLAUDE VOICE ──────────────────────────────────── */
+.claude-voice {
+  margin-top: 32px;
+}
+
+.claude-voice p {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(128, 164, 237, 0.85);
+}
+
+.claude-voice-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+}
+
+/* ─── STACKED SECTION IMAGES ────────────────────────── */
+.section-img-stack {
+  margin-bottom: 36px;
+}
+
+.section-img-stack .section-img {
+  margin-bottom: 8px;
+}
+
+.section-img-stack .section-img:last-child {
+  margin-bottom: 0;
+}
+
+.claude-label {
+  font-weight: bold;
+  margin-right: 6px;
+}
+
+/* ─── CLAUDE VOICE LIGHTBOX ─────────────────────────── */
+.cv-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  background: rgba(0, 5, 0, 0.92);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  cursor: zoom-out;
+}
+
+.cv-lightbox-backdrop.open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.cv-lightbox-backdrop img {
+  max-width: 92vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  transform: scale(0.94);
+  transition: transform 0.25s ease;
+}
+
+.cv-lightbox-backdrop.open img {
+  transform: scale(1);
+}
+
+.claude-voice-img {
+  cursor: zoom-in;
+}
+
 /* ─── FOOTER ────────────────────────────────────────── */
 .site-footer {
   text-align: center;

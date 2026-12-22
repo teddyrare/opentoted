@@ -139,8 +139,41 @@
     }, { once: true });
   }
 
-  pirateBtn.addEventListener('click', openPirate);
-  pirateClose.addEventListener('click', closePirate);
-  pirateBackdrop.addEventListener('click', (e) => { if (e.target === pirateBackdrop) closePirate(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePirate(); });
+  if (pirateBtn && pirateBackdrop && pirateClose) {
+    pirateBtn.addEventListener('click', openPirate);
+    pirateClose.addEventListener('click', closePirate);
+    pirateBackdrop.addEventListener('click', (e) => { if (e.target === pirateBackdrop) closePirate(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePirate(); });
+  }
+
+  // Claude Voice image lightbox
+  const cvImgs = document.querySelectorAll('.claude-voice-img');
+  if (cvImgs.length) {
+    const cvBackdrop = document.createElement('div');
+    cvBackdrop.className = 'cv-lightbox-backdrop';
+    const cvLightboxImg = document.createElement('img');
+    cvBackdrop.appendChild(cvLightboxImg);
+    document.body.appendChild(cvBackdrop);
+
+    function openCvLightbox(src, alt) {
+      cvLightboxImg.src = src;
+      cvLightboxImg.alt = alt;
+      cvBackdrop.style.display = 'flex';
+      requestAnimationFrame(() => cvBackdrop.classList.add('open'));
+    }
+
+    function closeCvLightbox() {
+      cvBackdrop.classList.remove('open');
+      cvBackdrop.addEventListener('transitionend', () => {
+        cvBackdrop.style.display = 'none';
+      }, { once: true });
+    }
+
+    cvImgs.forEach(img => {
+      img.addEventListener('click', () => openCvLightbox(img.src, img.alt));
+    });
+
+    cvBackdrop.addEventListener('click', closeCvLightbox);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCvLightbox(); });
+  }
 })();
